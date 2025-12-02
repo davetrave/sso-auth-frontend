@@ -1,0 +1,32 @@
+{
+  "dashboard_profile_link": "Profile",
+  "dashboard_title": "Welcome to the SSO Portal",
+  "dashboard_subtitle": "Your central launchpad for all applications.",
+  "movies_app_name": "Movies App",
+  "movies_app_desc": "Access the movie CRUD dashboard and secured resources.",
+  "other_app_name": "Other App",
+  "other_app_desc": "Protected resources for the Course application.",
+  "launch_app_button": "Launch Application",
+  "footer_note": "When accessing an app, the shared .localtest.me cookie is automatically checked. If authentication is required, you will be redirected back here.",
+  "login_title": "SSO Login Portal",
+  "login_subtitle_continue": "Continue to:",
+  "login_button": "Log In",
+  "username_placeholder": "Username",
+  "password_placeholder": "Password",
+  
+  "otp_heading": "Two-Factor Authentication",
+  "otp_sent_message": "A 6-digit code has been sent to the email associated with",
+  "otp_placeholder": "Enter 6-Digit OTP",
+  "verify_otp_button": "Verify & Log In",
+  "otp_required_message": "A code has been sent to your email. Please enter it below.",
+  "otp_label": "OTP Code",
+  "back_button": "Back",
+
+  "status_authenticating": "Authenticating...",
+  "status_otp_sent": "OTP sent to your email.",
+  "status_login_success": "Login Successful! Redirecting...",
+  "status_login_failed_prefix": "Login Failed:",
+  "status_verifying": "Verifying OTP...",
+  "status_verification_success": "Verification Successful! Redirecting...",
+  "status_verification_failed_prefix": "Verification Failed:"
+}

@@ -1,0 +1,32 @@
+{
+  "dashboard_profile_link": "መገለጫ",
+  "dashboard_title": "ወደ ኤስ.ኤስ.ኦ (SSO) ፖርታል እንኳን ደህና መጡ",
+  "dashboard_subtitle": "ለሁሉም መተግበሪያዎችዎ ማዕከላዊ ማስጀመሪያ ነጥብዎ።",
+  "movies_app_name": "የፊልሞች መተግበሪያ",
+  "movies_app_desc": "የፊልም CRUD ዳሽቦርድ እና የተጠበቁ መገልገያዎችን ይድረሱ።",
+  "other_app_name": "ሌላ መተግበሪያ",
+  "other_app_desc": "ለኮርስ ማመልከቻ የተጠበቁ መገልገያዎች።",
+  "launch_app_button": "መተግበሪያውን አስጀምር",
+  "footer_note": "መተግበሪያን ሲደርሱ፣ የጋራው .localtest.me ኩኪ በራስ-ሰር ይፈተሻል። ማረጋገጫ ከሚያስፈልግዎት፣ ወደዚህ ይመለሳሉ።",
+
+  "login_title": "የአንድ ጊዜ መግቢያ ፖርታል",
+  "login_subtitle_continue": "ቀጥል ወደ:",
+  "login_button": "ግባ",
+  "username_placeholder": "የተጠቃሚ ስም",
+  "password_placeholder": "የይለፍ ቃል",
+  "otp_heading": "ባለ ሁለት ደረጃ ማረጋገጫ",
+  "otp_sent_message": "ባለ 6 አሀዝ ኮድ ከዚህ ጋር ለተገናኘው ኢሜል ተልኳል",
+  "otp_placeholder": "ባለ 6 አሀዝ ኮድ አስገባ",
+  "verify_otp_button": "አረጋግጥና ግባ",
+  "otp_required_message": "ኮድ ወደ ኢሜልዎ ተልኳል። እባክዎ ከታች ያስገቡ።",
+  "otp_label": "የአንድ ጊዜ ኮድ",
+  "back_button": "ተመለስ",
+
+  "status_authenticating": "እየተረጋገጠ ነው...",
+  "status_otp_sent": "የአንድ ጊዜ ኮድ ወደ ኢሜልዎ ተልኳል",
+  "status_login_success": "መግቢያ ተሳክቷል! እያዞረ ነው...",
+  "status_login_failed_prefix": "መግቢያ አልተሳካም:",
+  "status_verifying": "ኮድ እየተረጋገጠ ነው...",
+  "status_verification_success": "ማረጋገጫ ተሳክቷል! እያዞረ ነው...",
+  "status_verification_failed_prefix": "ማረጋገጫ አልተሳካም:"
+}
