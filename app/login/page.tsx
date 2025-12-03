@@ -5,7 +5,7 @@ import LoginClient from '@/components/LoginClient'; // 🔑 Import the new clien
 import LangSwitch from '@/components/LangSwitch'; // 🔑 Import the new switch component
 
 // --- CONFIGURATION ---
-const DEFAULT_REDIRECT_URL: string = 'https://app1.localtest.me:3001/';
+const DEFAULT_REDIRECT_URL: string = '/';
 
 // Define the expected props for the Server Component (query parameters)
 type Props = {

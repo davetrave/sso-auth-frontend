@@ -7,7 +7,7 @@ import { Dictionary } from '@/lib/get-translations'; // Import the type
 // --- CONFIGURATION ---
 const AUTH_API_URL: string = "https://api.auth.localtest.me:7295/api/Auth/login"; 
 const OTP_VERIFY_API_URL: string = 'https://api.auth.localtest.me:7295/api/Auth/verify-otp';
-const DEFAULT_REDIRECT_URL: string = 'https://app1.localtest.me:3001/';
+const DEFAULT_REDIRECT_URL: string = '/';
 
 
 type LoginClientProps = {
@@ -53,9 +53,9 @@ export default function LoginClient({ dict, redirectTarget }: LoginClientProps):
             }
 
         } catch (error) {
-            console.error('Login error:', error); 
-            const err = error as AxiosError;
-            const msg = err.response?.data?.toString() || err.message;
+            console.error('Login error:', error);
+            const err = error as AxiosError<{ message?: string }>;
+            const msg = err.response?.data?.message || err.response?.data?.toString() || err.message;
             setMessage(`${dict.status_login_failed_prefix} ${msg}`); // 🔑 Localized prefix
         }
     };
